@@ -1,0 +1,271 @@
+@import url("https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Lobster&display=swap");
+
+.yeseva-one {
+  font-family: "Yeseva One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+/*popnis font*/
+
+.lobster-regular {
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-thin {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.text-color {
+  color: orange;
+}
+.text-colo-2 {
+  color: rgba(67, 67, 67, 1);
+}
+
+/*the end*/
+
+.hero {
+  display: flex;
+  align-items: center;
+  max-width: 1440px;
+  justify-content: center;
+  margin: auto;
+}
+
+.hero-text {
+  width: 100%;
+}
+.hero-image {
+  width: 50%;
+}
+
+.hero-taitle {
+  border-left: 4px solid red;
+  font-size: 4rem;
+  border-radius: 2px;
+}
+.hero-pera {
+  font-size: 1.2rem;
+}
+.btn {
+  width: 250px;
+  height: 35px;
+  color: aliceblue;
+  padding: 30px 30px 50px 30px;
+  font-size: 1.3rem;
+  border-radius: 10px;
+  background-color: rgba(255, 89, 89, 1);
+  border: none;
+}
+.hero-last-text {
+  margin-top: 60px;
+  font-size: 1.5rem;
+}
+
+/* my mission*/
+.my-mission-taitle {
+  text-align: center;
+  font-weight: 700;
+  font-size: 2rem;
+  margin-top: 100px;
+}
+
+.card-items {
+  display: flex;
+  gap: 20px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.card-1,
+.card-2,
+.card-3 {
+  background-color: rgba(79, 157, 166, 0.1);
+  padding: 60px;
+  border-radius: 20px;
+}
+.card-2 {
+  background-color: antiquewhite;
+}
+.card-3 {
+  background-color: rgba(255, 89, 89, 0.1);
+}
+.card-img {
+  width: 141px;
+  height: 141px;
+}
+.card-deatail {
+  font-size: 1.5rem;
+}
+
+.devoloper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 1440px;
+  margin: 120px auto;
+  gap: 100px;
+}
+
+.position {
+  position: relative;
+}
+.shap {
+  position: absolute;
+  height: 227px;
+  width: 227px;
+  left: -120px;
+  top: 30px;
+  z-index: -10;
+}
+.coding-pic {
+  height: 400px;
+  width: 400px;
+  border-radius: 20px;
+}
+.taitle {
+  font-weight: 800;
+  font-size: 2rem;
+}
+.btnn {
+  width: 250px;
+  height: 35px;
+  color: aliceblue;
+  padding: 30px 30px 50px 30px;
+  font-size: 1rem;
+  border-radius: 10px;
+  background-color: rgba(255, 89, 89, 1);
+  border: none;
+  margin-top: 20px;
+}
+.devoloper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 1440px;
+  margin: 120px auto;
+  gap: 100px;
+}
+
+.positione {
+  position: relative;
+}
+.shapi {
+  position: absolute;
+  height: 227px;
+  width: 227px;
+  left: 270px;
+  bottom: -70px;
+  z-index: -1;
+}
+.coding-pic {
+  height: 400px;
+  width: 400px;
+  border-radius: 20px;
+}
+.taitle {
+  font-weight: 800;
+  font-size: 2rem;
+}
+.btnn {
+  width: 250px;
+  height: 20px;
+  color: aliceblue;
+  padding: 30px 30px 50px 30px;
+  font-size: 1rem;
+  border-radius: 10px;
+  background-color: rgba(255, 89, 89, 1);
+  border: none;
+  margin-top: 20px;
+}
+
+.first-foot {
+  display: flex;
+  align-items: center;
+  max-width: 1440px;
+  margin: 0 auto;
+  gap: 100px;
+}
+.app-pic {
+  width: 350px;
+  height: 600px;
+}
+
+.picture {
+  position: relative;
+}
+.shape-1 {
+  position: absolute;
+  width: 147px;
+  height: 147px;
+  left: -30px;
+  z-index: -1;
+  top: -30px;
+}
+.shape-2 {
+  position: absolute;
+
+  width: 100px;
+  height: 100px;
+  bottom: 120px;
+  z-index: -1;
+  right: 50px;
+}
+.shape-3 {
+  position: absolute;
+
+  width: 100px;
+  height: 100px;
+  bottom: 0;
+  z-index: -1;
+}
+
+footer {
+  background-color: black;
+  color: aliceblue;
+  text-align: center;
+  padding: 50px;
+  margin-top: 30px;
+}
+
+@media screen and (max-width: 576px) {
+  .hero,
+  .card-items,
+  .devoloper,
+  .first-foot {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .btn, .btnn{
+    width: 100%;
+  }
+  .shap,
+  .shape-1,
+  .shape-2,
+  .shape-3,
+  .shapi {
+    display: none;
+  }
+  .hero-image,
+  .coding-pic, .footer {
+    width: 100%;
+  }
+}
+
+@media screen and (min-width:576px) and (max-width:992px) {
+
+    
+      .shap,
+  .shape-1,
+  .shape-2,
+  .shape-3,
+  .shapi {
+    display: none;
+  }
+}
